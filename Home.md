@@ -20,8 +20,8 @@ The source code is freely available here on GitHub under the MIT license.
     * [[Running ACCIV|Running ACCIV]]
     * [[ACCIV output|Viewing Output]]
   - The Art of ACCIV
-    * [OptimizingParameters Optimizing input parameters]
-    * [CalculatingUncertainties Calculating uncertainties]
-    * [Visualization Visualizing ACCIV output]
-  - [MasteringACCIV Mastering ACCIV]
-  - [FrequentlyAskedQuestions Frequently Asked Questions]
+    * [[Optimizing input parameters|Optimizing Parameters]]
+    * [[Calculating uncertainties|Calculating Uncertainties]]
+    * [[Visualizing ACCIV output|Visualization]]
+  - [[Mastering ACCIV|Mastering ACCIV]]
+  - [[Frequently Asked Questions|Frequently Asked Questions]]
