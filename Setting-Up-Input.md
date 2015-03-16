@@ -36,7 +36,7 @@ time                     Dataset {1/1}
 
 Opening the same file in HDFView shows:
 
-https://sites.google.com/site/xylarstorm/home/image-hdfview.png
+![](https://sites.google.com/site/xylarstorm/home/image-hdfview.png)
 
 The *`bounds`* dataset gives the location of the corners of the images in physical units `[xMin, xMax, yMin, yMax]`, which can either be units of length or longitude/latitude. The *`data`* is the actual image data in 64-bit floating point. The *`mask`* is 0 where data should be ignored, and 1 where data should be included (stored as 8-bit unsigned integers). The *`time`* gives the time of the frame. Typically the units of time would be seconds, with `image000.h5` having time=0 and the following images having time=elapsed seconds since the first frame. This way, the ACCIV output is in units of length/second. 
 
