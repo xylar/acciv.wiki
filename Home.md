@@ -1,4 +1,4 @@
-#summary 0. Overview of the ACCIV Documentation.
+0. Overview of the ACCIV Documentation.
 
 Written and maintained by:
 
