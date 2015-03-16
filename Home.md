@@ -16,9 +16,9 @@ The source code is freely available here on GitHub under the MIT license.
 ## Table of Contents
   - The Mechanics of ACCIV
     * [[Installing ACCIV|Installing ACCIV]]
-    * [SettingUpInput Preparing image datasets and choosing parameter values]
-    * [RunningACCIV Running ACCIV]
-    * [ViewingOutput ACCIV output]
+    * [[Preparing image datasets and choosing parameter values|Setting Up Input]]
+    * [[Running ACCIV|Running ACCIV]]
+    * [[ACCIV output|Viewing Output]]
   - The Art of ACCIV
     * [OptimizingParameters Optimizing input parameters]
     * [CalculatingUncertainties Calculating uncertainties]
