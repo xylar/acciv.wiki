@@ -1,5 +1,3 @@
-# Overview of the ACCIV Documentation.
-
 Written and maintained by:
 
 [Xylar Asay-Davis](mailto:xylarstorm@gmail.com) (Potsdam Institute for Climate Impact Research)
@@ -15,7 +13,7 @@ The source code is freely available here on GitHub under the MIT license.
 
 ## Table of Contents
   - The Mechanics of ACCIV
-    * [InstallingACCIV Installing ACCIV]
+    * [[Installing ACCIV|Installing ACCIV]]
     * [SettingUpInput Preparing image datasets and choosing parameter values]
     * [RunningACCIV Running ACCIV]
     * [ViewingOutput ACCIV output]
