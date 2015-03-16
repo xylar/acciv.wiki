@@ -2,9 +2,9 @@
 
 Written and maintained by:
 
-[mailto:xylarstorm@gmail.com Xylar Asay-Davis] (Potsdam Institute for Climate Impact Research/New York University)
+[Xylar Asay-Davis](mailto:xylarstorm@gmail.com) (Potsdam Institute for Climate Impact Research/New York University)
 
-[http://astro.berkeley.edu/~mikewong/ Mike Wong] (UC Berkeley Astronomy)
+[Mike Wong](http://astro.berkeley.edu/~mikewong/) (UC Berkeley Astronomy)
 
 
 = About ACCIV =
