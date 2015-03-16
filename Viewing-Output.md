@@ -1,6 +1,6 @@
 # How to view ACCIV output.
 
-See [[Preparing image datasets for use in ACCIV|Setting Up Input]] for more information on the HDF5 files used in ACCIV.
+See [[Setting Up Input|Setting Up Input]] for more information on the HDF5 files used in ACCIV.
  
 When ACCIV is working, it creates a `_work` directory (the name is set in `parameters.ascii`) and fills it with intermediate files. When ACCIV completes, it creates two output HDF5 files, so the directory contents look like this after ACCIV finishes a pass:
 ```
