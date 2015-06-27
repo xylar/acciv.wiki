@@ -4,7 +4,7 @@ Xylar considers the "scattered" vector data to be the "true" output of ACCIV.  T
 
 **Does ACCIV run on Windows as well as Unix (Linux, Mac OSX, etc.)?**
 
-Yes, we have had little difficulty getting ACCIV to work under cygwin on Windows.  There is also a Visual Studio project file for ACCIV (though it's a bit out of date.  The process of building the libraries that ACCIV depends on in Visual Studio is unfortunately rather complicated.  Xylar would be happy to help anyone working in Visual Studio to get set up, but we're not supporting this platform unless we see demand for it. 
+Yes, we have had little difficulty getting ACCIV to work under cygwin on Windows.  There is also a Visual Studio project file for ACCIV (though it's a bit out of date).  The process of building the libraries that ACCIV depends on in Visual Studio is unfortunately rather complicated.  Xylar would be happy to help anyone working in Visual Studio to get set up, but we're not supporting this platform unless we see demand for it. 
 
 **What are the boundary conditions on the ACCIV velocity field?**
 
