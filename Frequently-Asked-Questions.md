@@ -23,3 +23,17 @@ The only penalty to having a large *stride* is more computation time.  That para
 We have found that one important feature of a set of images is the "effective resolution" of the images---we take a Fourier spectrum of the image and see at what length scale you hit the noise floor.  (We discuss this in Asay-Davis et al. (2009).)   There should be a relationship between this length scale and the minimum *correlation box size* that produces reasonable results, but we have not worked with a large enough number of disparate datasets to establish this fact with certainty.  Still, it seems intuitive that there will not be reliable features to track at length scales where noise dominates.
 
 It has been our goal to automate parameter choices to the degree possible.  For us, the types of image data that we get from vastly different spacecraft are just so varied that we find that we have to investigate the image noise level, resolution, alignment, etc. every time we get a new data set.  This is something Xylar is happy to work with you on in any way he can.
+
+**I'm getting errors about a missing HDF5 (or other) library at runtime.  What's going wrong?**
+
+If you see an error something like
+```
+../../acciv/makeGeometryFactors.exe: error while loading shared libraries: libhdf5.so.101: cannot open shared object file: No such file or directory
+```
+the issue is most likely that you have installed HDF5 into a non-standard location that can't be found by your system without your help. This is an issue with dynamic libraries generally and HDF5 (at least with the default configuration) in specific.  If you install them in a non-standard location (e.g. `/home/xylar/software/hdf5`), your system has no way to know where they are unless you tell it.  The solution is to add that path to the system variable ``LD_LIBRARY_PATH``:
+
+``
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/xylar/software/hdf5
+``
+
+You don't need to recompile the code, you just need to do that before you run.  If you have other libraries in non-standard locations, just add them with colons (:) between each path.
