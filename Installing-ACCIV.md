@@ -116,6 +116,6 @@ This is where the libraries (see above) are listed so they can be linked at comp
 
 Once you have the paths to your libraries set, just type make at the command line in the `acciv` directory and ACCIV should compile flawlessly. 
 
-The executable file will be `acciv.exe`, unless you’ve changed the makefile.
+The executable file will be `acciv`, unless you’ve changed the Makefile.
 
-If there are problems with compilation, and you’re sure you have all the libraries installed and properly linked in the makefile, then please submit an [“Issue”](https://github.com/xylar/acciv/issues) with an error report. We will all try to help debug your problem.
+If there are problems with compilation, and you’re sure you have all the libraries installed and properly linked in the Makefile, then please submit an [“Issue”](https://github.com/xylar/acciv/issues) with an error report. We will all try to help debug your problem.
