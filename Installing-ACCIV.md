@@ -3,7 +3,34 @@
 ## Basic requirements
 You need a flavor or unix or a unix-like environment (e.g. cygwin) and a c++ compiler to be able to build ACCIV.  To run certain scripts included with ACCIV, you may need to install the csh shell.
 
-## Installing dependencies (external libraries)
+## Installing dependencies the easy way: an Anaconda environment
+To get all the dependencies in one place, do the following.
+
+1. Install Miniconda:
+```bash
+# skip these first 2 steps if you already have Anaconda installed
+wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
+/bin/bash Miniconda2-latest-Linux-x86_64.sh
+```
+2. create a new environment called `acciv`
+```bash
+source ~/miniconda2/etc/profile.d/conda.sh
+conda create -n acciv python=2 numpy scipy matplotlib h5py hdf5 fftw
+```
+3. build `acciv` (see below for more details)
+  a. `cd acciv`
+  b. copy Makefile-default to Makefile
+  c. edit Makefile to add `-I ~/miniconda2/envs/acciv/include` to `CPPINCLUDES` 
+  d. edit Makefile to add `-L ~/miniconda2/envs/acciv/lib` to `LIBS`
+  e. run `make`
+
+4. Do the following each time you open a new shell where you would like to run `acciv`
+```bash
+source ~/miniconda2/etc/profile.d/conda.sh
+conda activate acciv
+export LD_LIBRARY_PATH=~/miniconda2/envs/acciv/lib:$LD_LIBRARY_PATH
+```
+## Installing dependencies (external libraries) manually
 In order to compile, ACCIV requires two libraries: FFTW3 and HDF5.
 
 ### FFTW3
